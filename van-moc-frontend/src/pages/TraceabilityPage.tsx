@@ -7,7 +7,7 @@ import './TraceabilityPage.css'
 const craftImage = (name: string) =>
   `/image/VanMoc/${encodeURIComponent('Trang Hành Trình Chế Tác')}/${encodeURIComponent(name)}`
 
-const nfcHero = '/image/truy-xuat/nfc-hero.jpg'
+const nfcHero = '/image/truy-xuat/the-cam-on-nfc.jpg'
 
 const CARE = [
   'Tránh để sản phẩm tiếp xúc lâu với nước hoặc môi trường ẩm.',
@@ -65,7 +65,9 @@ export function TraceabilityPage() {
           <figure className="tx-intro__media">
             <img
               src={nfcHero}
-              alt="Chạm NFC trên sản phẩm Vân Mộc để mở hành trình chế tác"
+              alt="Thiệp cảm ơn Vân Mộc tích hợp NFC để khám phá làng nghề Thụy Ứng"
+              width={1536}
+              height={1024}
             />
           </figure>
         </div>

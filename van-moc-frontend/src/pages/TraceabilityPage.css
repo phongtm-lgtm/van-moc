@@ -145,17 +145,14 @@
 .tx-intro__media {
   margin: 0;
   overflow: hidden;
-  aspect-ratio: 5 / 4;
-  min-height: min(420px, 58svh);
+  aspect-ratio: 3 / 2;
   background: #e8d5b7;
 }
 
 .tx-intro__media img {
   display: block;
   width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: 62% center;
+  height: auto;
 }
 
 /* ── Story: image-led asymmetric ── */
@@ -308,7 +305,6 @@
     gap: 1.5rem;
   }
 
-  .tx-intro__media,
   .tx-story__hero,
   .tx-detail__media {
     min-height: 0;
